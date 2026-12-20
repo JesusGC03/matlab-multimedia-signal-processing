@@ -1,0 +1,13 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.asv
+*.m~
+slprj/
+*.slxc
+
+# Heavy Media Assets
+*.yuv
+*.rgb
+*.mp4
+*.avi
