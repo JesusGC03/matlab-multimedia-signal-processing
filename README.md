@@ -54,12 +54,3 @@ matlab-multimedia-signal-processing/
 - **`irysdvbc.slx` & `irysdvbc_init.m`:** Simulink transceiver model implementing QAM constellation mapping, channel noise injection, and receiver synchronization.
 - **`IRyS_P4_VOLUNTARIA_DVBC.mlx`:** Interactive analysis of bit error rate (BER), constellation diagrams, and channel capacity.
 
----
-
-## 👤 Author
-
-**Jesús Gay Canelada**  
-Telematics Engineering Student @ Universidad de Alcalá (UAH)  
-- LinkedIn: [linkedin.com/in/jesus-gay](https://www.linkedin.com/in/jesus-gay)  
-- GitHub: [@JesusGC03](https://github.com/JesusGC03)  
-- Email: [jgaycanelada@gmail.com](mailto:jgaycanelada@gmail.com)
